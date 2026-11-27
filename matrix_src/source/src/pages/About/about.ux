@@ -1,41 +1,47 @@
 <template>
   <div class="page">
+    <div class="header-bar">
+      <div class="back-btn" onclick="onBackPress">
+        <text class="back-arrow">‹</text>
+      </div>
+      <text class="header-title">关于</text>
+      <div class="back-placeholder"></div>
+    </div>
+
     <list class="about-list">
-      <list-item class="logo-cell" type="logo">
-        <image class="app-logo" src="/Common/icon.png"></image>
+      <list-item class="prog-cell" type="prog">
+        <div class="prog-card">
+          <div class="prog-left">
+            <text class="prog-name">矩阵计算器</text>
+            <text class="prog-ver">V5.2.1</text>
+          </div>
+          <image class="prog-icon" src="/Common/icon.png"></image>
+        </div>
       </list-item>
-      <list-item class="name-cell" type="name">
-        <text class="app-name">矩阵计算器</text>
-      </list-item>
-      <list-item class="ver-cell" type="ver">
-        <text class="app-version">V5.2.1</text>
-      </list-item>
+
       <list-item class="sect-cell" type="sect">
         <text class="section-label">开发团队</text>
       </list-item>
-      <list-item class="card-cell" type="card">
-        <div class="dev-card">
-          <text class="person-text">@矩阵工作室</text>
-        </div>
+      <list-item class="name-cell" type="name">
+        <text class="person-text">@矩阵工作室</text>
       </list-item>
+
       <list-item class="sect-cell" type="sect">
         <text class="section-label">参与开发的人员</text>
       </list-item>
-      <list-item class="card-cell" type="card">
-        <div class="dev-card">
-          <text class="person-text">@jes_（Benjamin）</text>
-        </div>
+      <list-item class="name-cell" type="name">
+        <text class="person-text">@jes_（Benjamin）</text>
       </list-item>
-      <list-item class="card-cell" type="card">
-        <div class="dev-card">
-          <text class="person-text">@骷髅之凋</text>
-        </div>
+      <list-item class="name-cell" type="name">
+        <text class="person-text">@骷髅之凋</text>
       </list-item>
-      <list-item class="card-cell" type="card">
-        <div class="dev-card">
-          <text class="person-text">@一滩魂魂</text>
-        </div>
+      <list-item class="name-cell" type="name">
+        <text class="person-text">@一滩魂魂</text>
       </list-item>
+      <list-item class="name-cell" type="name">
+        <text class="person-text">@无源流沙</text>
+      </list-item>
+
       <list-item class="llab-cell" type="llab">
         <text class="link-label">官方网站</text>
       </list-item>
@@ -54,6 +60,7 @@
       <list-item class="ltxt-cell" type="ltxt">
         <text class="link-text">bandbbs.cn</text>
       </list-item>
+
       <list-item class="space-cell" type="space">
         <text class="spacer-text"></text>
       </list-item>
@@ -71,6 +78,45 @@
     align-items: center;
   }
 
+  .header-bar {
+    width: 100%;
+    height: 80px;
+    padding-left: 8px;
+    padding-right: 8px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .back-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .back-arrow {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .back-placeholder {
+    width: 64px;
+    height: 64px;
+  }
+
+  .header-title {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+  }
+
   .about-list {
     width: 320px;
     flex-grow: 1;
@@ -80,114 +126,109 @@
     align-items: center;
   }
 
-  .logo-cell {
+  .prog-cell {
     width: 320px;
-    height: 104px;
+    height: 145px;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
-  .app-logo {
-    width: 72px;
-    height: 72px;
-    border-radius: 18px;
-  }
-
-  .name-cell {
+  .prog-card {
     width: 320px;
-    height: 48px;
+    height: 145px;
+    border-radius: 28px;
+    background-color: #262626;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 16px;
+    padding-bottom: 16px;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    flex-direction: row;
+    justify-content: space-between;
   }
 
-  .app-name {
+  .prog-left {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .prog-name {
     color: #ffffff;
-    font-size: 32px;
+    font-size: 30px;
     font-weight: 800;
   }
 
-  .ver-cell {
-    width: 320px;
-    height: 34px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  .prog-ver {
+    color: #a8a8a8;
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 10px;
   }
 
-  .app-version {
-    color: #888888;
-    font-size: 22px;
-    font-weight: 700;
+  .prog-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    margin-top: 50px;
   }
 
   .sect-cell {
     width: 320px;
-    height: 48px;
-    margin-top: 8px;
+    height: 44px;
+    margin-top: 14px;
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
   }
 
   .section-label {
-    color: #888888;
-    font-size: 22px;
-    font-weight: 800;
+    color: #999999;
+    font-size: 24px;
+    font-weight: 700;
   }
 
-  .card-cell {
+  .name-cell {
     width: 320px;
-    height: 72px;
+    height: 44px;
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
-  }
-
-  .dev-card {
-    width: 300px;
-    height: 60px;
-    border-radius: 30px;
-    background-color: #2a2a2a;
-    display: flex;
-    align-items: center;
-    justify-content: center;
   }
 
   .person-text {
     color: #ffffff;
-    font-size: 24px;
-    font-weight: 800;
+    font-size: 26px;
+    font-weight: 700;
   }
 
   .llab-cell {
     width: 320px;
-    height: 44px;
-    margin-top: 8px;
+    height: 40px;
+    margin-top: 12px;
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
   }
 
   .link-label {
-    color: #888888;
+    color: #999999;
     font-size: 22px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .ltxt-cell {
     width: 320px;
-    height: 36px;
+    height: 40px;
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
   }
 
   .link-text {
     color: #ffffff;
-    font-size: 22px;
-    font-weight: 800;
+    font-size: 24px;
+    font-weight: 700;
   }
 
   .space-cell {

@@ -1,7 +1,9 @@
 <template>
   <div class="page">
-    <div class="title-bar">
-      <text class="title-text">进制转换</text>
+    <div class="page-header">
+      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
+      <text class="header-title">进制转换</text>
+      <div class="header-right"></div>
     </div>
 
     <div class="base-nav">
@@ -70,25 +72,52 @@
     align-items: center;
   }
 
-  .title-bar {
-    width: 320px;
-    height: 32px;
-    margin-top: 6px;
+  .page-header {
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-back {
+    width: 64px;
+    height: 64px;
+    margin-left: 10px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
-  .title-text {
-    color: #ffffff;
-    font-size: 24px;
-    font-weight: 800;
+  .back-icon {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .header-title {
+    flex-grow: 1;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: center;
+  }
+
+  .header-right {
+    width: 64px;
+    height: 64px;
+    margin-right: 10px;
+    background-color: transparent;
   }
 
   .base-nav {
     width: 320px;
-    height: 38px;
-    margin-top: 6px;
+    height: 34px;
+    margin-top: 2px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -97,35 +126,38 @@
 
   .base-btn {
     width: 48px;
-    height: 34px;
-    border-radius: 17px;
-    background-color: #2a2a2a;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .base-nav-text {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 24px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .base-label {
     width: 150px;
-    height: 34px;
-    color: #9370db;
+    height: 30px;
+    color: #FFFFFF;
     font-size: 20px;
-    font-weight: 800;
+    font-weight: 700;
     text-align: center;
   }
 
   .input-box {
     width: 320px;
-    height: 44px;
-    border-radius: 16px;
-    background-color: #1a1a1a;
-    margin-top: 4px;
+    height: 36px;
+    border-radius: 24px;
+    background-color: #000000;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #262626;
+    margin-top: 2px;
     padding-left: 14px;
     padding-right: 14px;
     display: flex;
@@ -134,30 +166,33 @@
   }
 
   .input-value {
-    width: 292px;
-    color: #ffffff;
+    width: 288px;
+    color: #FFFFFF;
     font-size: 22px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .convert-arrow {
     width: 320px;
-    height: 24px;
+    height: 16px;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .arrow-text {
-    color: #888888;
+    color: #999999;
     font-size: 20px;
   }
 
   .result-box {
     width: 320px;
-    height: 44px;
-    border-radius: 16px;
-    background-color: #1a1a1a;
+    height: 36px;
+    border-radius: 24px;
+    background-color: #000000;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #262626;
     margin-top: 2px;
     padding-left: 14px;
     padding-right: 14px;
@@ -168,22 +203,22 @@
 
   .result-label {
     width: 72px;
-    color: #888888;
+    color: #999999;
     font-size: 14px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .result-value {
-    width: 220px;
-    color: #9370db;
+    width: 216px;
+    color: #FFFFFF;
     font-size: 20px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .to-base-nav {
     width: 320px;
-    height: 34px;
-    margin-top: 4px;
+    height: 30px;
+    margin-top: 2px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -192,26 +227,26 @@
 
   .small-btn {
     width: 44px;
-    height: 30px;
-    border-radius: 15px;
-    background-color: #2a2a2a;
+    height: 26px;
+    border-radius: 13px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .small-text {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 20px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .to-base-label {
     width: 170px;
-    height: 30px;
-    color: #ffffff;
+    height: 26px;
+    color: #FFFFFF;
     font-size: 16px;
-    font-weight: 800;
+    font-weight: 700;
     text-align: center;
   }
 
@@ -226,46 +261,44 @@
 
   .key-row {
     width: 320px;
-    height: 46px;
+    height: 70px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
+    align-items: center;
     justify-content: center;
   }
 
   .key {
     width: 74px;
-    height: 40px;
-    border-radius: 20px;
+    height: 64px;
+    border-radius: 32px;
     margin-left: 3px;
     margin-right: 3px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .key-num {
-    background-color: rgba(128, 128, 128, 0.35);
-    border-width: 2px;
-    border-color: #888888;
+    background-color: #262626;
   }
 
   .key-func {
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    background-color: #262626;
   }
 
   .key-text {
-    color: #ffffff;
-    font-size: 24px;
-    font-weight: 800;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
   }
 
   .key-small {
-    color: #ffffff;
-    font-size: 15px;
-    font-weight: 800;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
   }
 </style>
 

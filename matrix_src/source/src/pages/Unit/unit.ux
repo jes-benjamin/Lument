@@ -1,7 +1,9 @@
 <template>
   <div class="page">
-    <div class="title-bar">
-      <text class="title-text">单位换算</text>
+    <div class="page-header">
+      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
+      <text class="header-title">单位换算</text>
+      <div class="header-right"></div>
     </div>
 
     <div class="cat-nav">
@@ -63,25 +65,52 @@
     align-items: center;
   }
 
-  .title-bar {
-    width: 320px;
-    height: 30px;
-    margin-top: 8px;
+  .page-header {
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-back {
+    width: 64px;
+    height: 64px;
+    margin-left: 10px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
-  .title-text {
-    color: #ffffff;
-    font-size: 24px;
-    font-weight: 800;
+  .back-icon {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .header-title {
+    flex-grow: 1;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: center;
+  }
+
+  .header-right {
+    width: 64px;
+    height: 64px;
+    margin-right: 10px;
+    background-color: transparent;
   }
 
   .cat-nav {
     width: 320px;
-    height: 42px;
-    margin-top: 4px;
+    height: 32px;
+    margin-top: 2px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -90,33 +119,33 @@
 
   .small-btn {
     width: 58px;
-    height: 40px;
-    border-radius: 20px;
-    background-color: #2a2a2a;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .small-text {
-    color: #ffffff;
-    font-size: 32px;
-    font-weight: 800;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 700;
   }
 
   .cat-title {
     width: 160px;
-    height: 40px;
-    color: #ffffff;
+    height: 30px;
+    color: #FFFFFF;
     font-size: 22px;
-    font-weight: 800;
+    font-weight: 700;
     text-align: center;
   }
 
   .unit-row {
     width: 320px;
-    height: 42px;
-    margin-top: 4px;
+    height: 32px;
+    margin-top: 2px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -125,9 +154,9 @@
 
   .unit-btn {
     width: 126px;
-    height: 40px;
-    border-radius: 20px;
-    background-color: #555555;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -135,9 +164,9 @@
 
   .swap-btn {
     width: 58px;
-    height: 40px;
-    border-radius: 20px;
-    background-color: #9370db;
+    height: 30px;
+    border-radius: 15px;
+    background-color: #0D6EFF;
     margin-left: 6px;
     margin-right: 6px;
     display: flex;
@@ -146,23 +175,26 @@
   }
 
   .unit-btn-text {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 18px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .swap-text {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 24px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .input-box {
     width: 320px;
-    height: 44px;
-    border-radius: 18px;
-    background-color: #1a1a1a;
-    margin-top: 4px;
+    height: 32px;
+    border-radius: 24px;
+    background-color: #000000;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #262626;
+    margin-top: 2px;
     padding-left: 14px;
     padding-right: 14px;
     display: flex;
@@ -173,10 +205,13 @@
 
   .result-box {
     width: 320px;
-    height: 44px;
-    border-radius: 18px;
-    background-color: #1a1a1a;
-    margin-top: 4px;
+    height: 32px;
+    border-radius: 24px;
+    background-color: #000000;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #262626;
+    margin-top: 2px;
     padding-left: 14px;
     padding-right: 14px;
     display: flex;
@@ -187,22 +222,24 @@
 
   .input-value {
     width: 216px;
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 25px;
-    font-weight: 800;
+    font-weight: 700;
+    line-height: 28px;
   }
 
   .result-value {
     width: 216px;
-    color: #9370db;
+    color: #FFFFFF;
     font-size: 25px;
-    font-weight: 800;
+    font-weight: 700;
+    line-height: 28px;
   }
 
   .unit-label {
-    color: #888888;
+    color: #999999;
     font-size: 17px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .keyboard {
@@ -216,7 +253,7 @@
 
   .key-row {
     width: 320px;
-    height: 54px;
+    height: 70px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
@@ -226,9 +263,11 @@
 
   .key {
     width: 74px;
-    height: 50px;
+    height: 64px;
     margin-left: 3px;
     margin-right: 3px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -236,44 +275,41 @@
 
   .wide-key {
     width: 152px;
-    height: 50px;
-    border-radius: 25px;
+    height: 64px;
+    border-radius: 32px;
     margin-left: 4px;
     margin-right: 4px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .key-num {
-    border-radius: 25px;
-    background-color: rgba(128, 128, 128, 0.35);
-    border-width: 2px;
-    border-color: #888888;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-func {
-    border-radius: 25px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-ac {
-    border-radius: 25px;
-    background-color: #d32f2f;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-label {
-    color: #ffffff;
-    font-size: 28px;
-    font-weight: 800;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
   }
 
   .key-label-sm {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 20px;
-    font-weight: 800;
+    font-weight: 700;
   }
 </style>
 

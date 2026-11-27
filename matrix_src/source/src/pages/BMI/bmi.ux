@@ -1,6 +1,10 @@
 <template>
   <div class="page">
-    <text class="title-text">BMI计算</text>
+    <div class="page-header">
+      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
+      <text class="header-title">BMI计算</text>
+      <div class="header-right"></div>
+    </div>
 
     <div class="input-row">
       <div class="field-btn" onclick="selectField('height')">
@@ -55,17 +59,52 @@
     align-items: center;
   }
 
-  .title-text {
-    color: #ffffff;
-    font-size: 24px;
-    font-weight: 800;
-    margin-top: 14px;
+  .page-header {
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-back {
+    width: 64px;
+    height: 64px;
+    margin-left: 10px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .back-icon {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .header-title {
+    flex-grow: 1;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: center;
+  }
+
+  .header-right {
+    width: 64px;
+    height: 64px;
+    margin-right: 10px;
+    background-color: transparent;
   }
 
   .input-row {
     width: 320px;
-    height: 82px;
-    margin-top: 10px;
+    height: 62px;
+    margin-top: 4px;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -73,9 +112,9 @@
 
   .field-btn {
     width: 152px;
-    height: 78px;
-    border-radius: 24px;
-    background-color: #1a1a1a;
+    height: 62px;
+    border-radius: 28px;
+    background-color: #262626;
     margin-left: 4px;
     margin-right: 4px;
     display: flex;
@@ -85,24 +124,26 @@
   }
 
   .field-label {
-    color: #888888;
+    color: #A8A8A8;
     font-size: 18px;
-    font-weight: 800;
+    font-weight: 700;
+    line-height: 22px;
   }
 
   .field-value {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 28px;
-    font-weight: 800;
+    font-weight: 700;
+    line-height: 34px;
     margin-top: 2px;
   }
 
   .result-card {
     width: 320px;
-    height: 74px;
-    border-radius: 24px;
-    background-color: #2a2a2a;
-    margin-top: 8px;
+    height: 64px;
+    border-radius: 28px;
+    background-color: #262626;
+    margin-top: 2px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -110,21 +151,23 @@
   }
 
   .result-main {
-    color: #9370db;
-    font-size: 30px;
-    font-weight: 800;
+    color: #FFFFFF;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 32px;
   }
 
   .result-desc {
-    color: #ffffff;
+    color: #999999;
     font-size: 20px;
-    font-weight: 800;
+    font-weight: 700;
+    line-height: 24px;
     margin-top: 2px;
   }
 
   .keyboard {
     width: 320px;
-    margin-top: 8px;
+    margin-top: 4px;
     flex-grow: 1;
     display: flex;
     flex-direction: column;
@@ -133,7 +176,7 @@
 
   .key-row {
     width: 320px;
-    height: 54px;
+    height: 70px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
@@ -143,10 +186,11 @@
 
   .key {
     width: 74px;
-    height: 48px;
-    border-radius: 22px;
+    height: 64px;
+    border-radius: 32px;
     margin-left: 3px;
     margin-right: 3px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -154,43 +198,38 @@
 
   .wide-key {
     width: 154px;
-    height: 48px;
-    border-radius: 22px;
+    height: 64px;
+    border-radius: 32px;
     margin-left: 3px;
     margin-right: 3px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .key-num {
-    background-color: rgba(128, 128, 128, 0.35);
-    border-width: 2px;
-    border-color: #888888;
+    background-color: #262626;
   }
 
   .key-func {
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    background-color: #262626;
   }
 
   .key-ok {
-    background-color: rgba(147, 112, 219, 0.35);
-    border-width: 2px;
-    border-color: #9370db;
+    background-color: #262626;
   }
 
   .key-text {
-    color: #ffffff;
-    font-size: 28px;
-    font-weight: 800;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
   }
 
   .key-small {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 18px;
-    font-weight: 800;
+    font-weight: 700;
   }
 </style>
 

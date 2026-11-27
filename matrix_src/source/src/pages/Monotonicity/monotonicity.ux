@@ -1,5 +1,11 @@
 <template>
   <div class="page">
+    <div class="page-header">
+      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
+      <text class="header-title">函数单调性计算</text>
+      <div class="header-right"></div>
+    </div>
+
     <div class="display-box">
       <text class="expr-text">{{displayExpression}}</text>
       <text class="result-text">{{result}}</text>
@@ -85,34 +91,78 @@
     align-items: center;
   }
 
+  .page-header {
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-back {
+    width: 64px;
+    height: 64px;
+    margin-left: 10px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .back-icon {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .header-title {
+    flex-grow: 1;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .header-right {
+    width: 64px;
+    height: 64px;
+    margin-right: 10px;
+    background-color: transparent;
+  }
+
   .display-box {
     width: 300px;
     height: 76px;
-    border-radius: 18px;
-    background-color: #1a1a1a;
+    border-radius: 24px;
+    background-color: #000000;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #262626;
     margin-top: 8px;
     padding: 6px 14px;
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: center;
     justify-content: center;
   }
 
   .expr-text {
     width: 272px;
-    height: 20px;
-    color: #888888;
-    font-size: 14px;
-    text-align: right;
+    height: 22px;
+    color: #999999;
+    font-size: 20px;
+    text-align: center;
   }
 
   .result-text {
     width: 272px;
-    height: 44px;
-    color: #ffffff;
-    font-size: 32px;
+    height: 42px;
+    color: #FFFFFF;
+    font-size: 34px;
     font-weight: 700;
-    text-align: right;
+    text-align: center;
   }
 
   .kb-list {
@@ -134,15 +184,15 @@
   }
 
   .kb-section-text {
-    color: #888888;
-    font-size: 15px;
+    color: #A8A8A8;
+    font-size: 18px;
     font-weight: 700;
     text-align: center;
   }
 
   .key-row {
     width: 320px;
-    height: 58px;
+    height: 70px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -151,9 +201,11 @@
 
   .key {
     width: 74px;
-    height: 52px;
+    height: 64px;
     margin-left: 3px;
     margin-right: 3px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -161,67 +213,57 @@
 
   .key-solve {
     width: 74px;
-    height: 52px;
+    height: 64px;
     margin-left: 3px;
     margin-right: 3px;
-    border-radius: 24px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    border-radius: 32px;
+    background-color: #0D6EFF;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .key-num {
-    border-radius: 26px;
-    background-color: rgba(128, 128, 128, 0.35);
-    border-width: 2px;
-    border-color: #888888;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-soft {
-    border-radius: 24px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-op {
-    border-radius: 24px;
-    background-color: rgba(147, 112, 219, 0.35);
-    border-width: 2px;
-    border-color: #9370db;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-equal {
-    border-radius: 24px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .num-text {
-    color: #ffffff;
-    font-size: 28px;
+    color: #FFFFFF;
+    font-size: 30px;
     font-weight: 700;
   }
 
   .num-dark {
-    color: #ffffff;
-    font-size: 28px;
+    color: #FFFFFF;
+    font-size: 30px;
     font-weight: 700;
   }
 
   .func-text {
-    color: #ffffff;
-    font-size: 16px;
+    color: #FFFFFF;
+    font-size: 20px;
     font-weight: 700;
   }
 
   .solve-text {
-    color: #ffffff;
-    font-size: 16px;
+    color: #FFFFFF;
+    font-size: 20px;
     font-weight: 700;
   }
 </style>
