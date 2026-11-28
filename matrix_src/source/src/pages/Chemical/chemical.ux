@@ -191,8 +191,8 @@
   }
 
   .key-row {
-    width: 328px;
-    height: 78px;
+    width: 320px;
+    height: 70px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -200,40 +200,37 @@
   }
 
   .key {
-    width: 82px;
-    height: 72px;
+    width: 74px;
+    height: 64px;
     border-radius: 32px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 4px;
-    border-color: #999999;
-  }
+      margin-left: 3px;
+    margin-right: 3px;}
 
   .key-more {
-    width: 164px;
-    height: 72px;
+    width: 156px;
+    height: 64px;
     border-radius: 32px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 4px;
-    border-color: #999999;
-  }
+      margin-left: 3px;
+    margin-right: 3px;}
 
   .key-ac-half {
-    width: 164px;
-    height: 72px;
+    width: 156px;
+    height: 64px;
     border-radius: 32px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 4px;
-    border-color: #999999;
-  }
+      margin-left: 3px;
+    margin-right: 3px;}
 
   .key-num {
     border-radius: 32px;
@@ -282,7 +279,7 @@
   .header-bar {
     width: 100%;
     height: 80px;
-    padding-left: 4px;
+    padding-left: 8px;
     padding-right: 8px;
     display: flex;
     flex-direction: row;
@@ -291,16 +288,14 @@
   }
 
   .back-btn {
-    width: 80px;
-    height: 80px;
+    width: 72px;
+    height: 72px;
     border-radius: 36px;
     background-color: #262626;
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 4px;
-    border-color: #999999;
   }
 
   .back-arrow {
@@ -310,7 +305,7 @@
   }
 
   .back-placeholder {
-    width: 80px;
+    width: 72px;
     height: 72px;
   }
 

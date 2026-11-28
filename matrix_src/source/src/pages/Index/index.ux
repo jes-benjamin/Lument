@@ -68,18 +68,16 @@
 
   .home-back {
     position: absolute;
-    top: 0px;
-    left: 4px;
-    width: 80px;
-    height: 80px;
+    top: 4px;
+    left: 8px;
+    width: 72px;
+    height: 72px;
     border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 3;
-    border-width: 4px;
-    border-color: #999999;
   }
 
   .home-back-arrow {
@@ -92,17 +90,16 @@
     position: absolute;
     top: 0px;
     right: 4px;
-    width: 80px;
-    height: 80px;
+    width: 72px;
+    height: 72px;
     border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 3;
-    border-width: 4px;
-    border-color: #999999;
-  }
+      margin-left: 3px;
+    margin-right: 3px;}
 
   .home-settings-img {
     width: 48px;
