@@ -78,7 +78,7 @@
     align-items: center;
     justify-content: center;
     z-index: 3;
-    border-width: 2px;
+    border-width: 5px;
     border-color: #999999;
   }
 
@@ -100,7 +100,7 @@
     align-items: center;
     justify-content: center;
     z-index: 3;
-    border-width: 2px;
+    border-width: 5px;
     border-color: #999999;
   }
 

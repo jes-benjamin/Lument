@@ -85,7 +85,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 2px;
+    border-width: 5px;
     border-color: #999999;
   }
 
@@ -188,7 +188,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 2px;
+    border-width: 5px;
     border-color: #999999;
   }
 
