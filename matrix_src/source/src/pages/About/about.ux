@@ -1,9 +1,7 @@
 <template>
   <div class="page">
     <div class="header-bar">
-      <div class="back-btn" onclick="onBackPress">
-        <text class="back-arrow">‹</text>
-      </div>
+      <div class="back-btn" onclick="onBackPress"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
       <text class="header-title">关于</text>
       <div class="back-placeholder"></div>
     </div>

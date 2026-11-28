@@ -3,7 +3,7 @@
     <!-- 输入模式 -->
     <div class="input-mode" if="{{!showResult}}">
       <div class="header-bar">
-        <div class="back-btn" onclick="goBack"><text class="back-text">‹</text></div>
+        <div class="back-btn" onclick="goBack"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
         <text class="header-title">三角几何</text>
         <div class="header-right"></div>
       </div>
@@ -25,26 +25,26 @@
 
       <div class="keyboard">
         <div class="key-row">
-          <div class="key key-num" onclick="pressNum('7')"><text class="num-text">7</text></div>
-          <div class="key key-num" onclick="pressNum('8')"><text class="num-text">8</text></div>
-          <div class="key key-num" onclick="pressNum('9')"><text class="num-text">9</text></div>
-          <div class="key key-soft" onclick="deleteNum"><text class="func-text">DEL</text></div>
+          <div class="key key-num" onclick="pressNum('7')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k7.png"></image></div>
+          <div class="key key-num" onclick="pressNum('8')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k8.png"></image></div>
+          <div class="key key-num" onclick="pressNum('9')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k9.png"></image></div>
+          <div class="key key-soft" onclick="deleteNum"><image class="key-glyph" style="width:60px;height:60px" src="/Common/ui/del.png"></image></div>
         </div>
         <div class="key-row">
-          <div class="key key-num" onclick="pressNum('4')"><text class="num-text">4</text></div>
-          <div class="key key-num" onclick="pressNum('5')"><text class="num-text">5</text></div>
-          <div class="key key-num" onclick="pressNum('6')"><text class="num-text">6</text></div>
-          <div class="key key-soft" onclick="clearSide"><text class="func-text">AC</text></div>
+          <div class="key key-num" onclick="pressNum('4')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k4.png"></image></div>
+          <div class="key key-num" onclick="pressNum('5')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k5.png"></image></div>
+          <div class="key key-num" onclick="pressNum('6')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k6.png"></image></div>
+          <div class="key key-soft" onclick="clearSide"><image class="key-glyph" style="width:60px;height:60px" src="/Common/ui/ac.png"></image></div>
         </div>
         <div class="key-row">
-          <div class="key key-num" onclick="pressNum('1')"><text class="num-text">1</text></div>
-          <div class="key key-num" onclick="pressNum('2')"><text class="num-text">2</text></div>
-          <div class="key key-num" onclick="pressNum('3')"><text class="num-text">3</text></div>
+          <div class="key key-num" onclick="pressNum('1')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k1.png"></image></div>
+          <div class="key key-num" onclick="pressNum('2')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k2.png"></image></div>
+          <div class="key key-num" onclick="pressNum('3')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k3.png"></image></div>
           <div class="key key-equal" onclick="drawTriangle"><text class="num-dark">绘制</text></div>
         </div>
         <div class="key-row">
           <div class="key key-num" onclick="pressNum('.')"><text class="num-text">.</text></div>
-          <div class="key key-num" onclick="pressNum('0')"><text class="num-text">0</text></div>
+          <div class="key key-num" onclick="pressNum('0')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k0.png"></image></div>
         </div>
       </div>
     </div>
@@ -52,7 +52,7 @@
     <!-- 结果模式 -->
     <div class="result-mode" if="{{showResult}}">
       <div class="result-header">
-        <div class="back-btn" onclick="backToInput"><text class="back-text">‹</text></div>
+        <div class="back-btn" onclick="backToInput"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
         <text class="header-title">三角形</text>
         <div class="header-right"></div>
       </div>
