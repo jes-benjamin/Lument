@@ -79,6 +79,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .back-icon {
@@ -202,6 +205,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .key-num {

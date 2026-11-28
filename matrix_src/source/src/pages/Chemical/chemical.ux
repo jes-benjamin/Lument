@@ -209,6 +209,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .key-more {
@@ -220,6 +223,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .key-ac-half {
@@ -231,6 +237,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .key-num {
@@ -297,6 +306,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .back-arrow {

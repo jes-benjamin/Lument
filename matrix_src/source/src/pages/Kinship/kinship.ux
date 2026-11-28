@@ -73,6 +73,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .back-arrow {
@@ -218,6 +221,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .action-clear {

@@ -43,6 +43,9 @@
     align-items: center;
     justify-content: center;
     margin-left: 8px;
+    box-sizing: border-box;
+    border-width: 2px;
+    border-color: #999999;
   }
 
   .back-icon {
