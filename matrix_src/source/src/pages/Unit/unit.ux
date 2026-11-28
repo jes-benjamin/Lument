@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <div class="page-header">
-      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
+      <div class="header-back" onclick="goBack"><text class="back-icon">‹</text></div>
       <text class="header-title">单位换算</text>
       <div class="header-right"></div>
     </div>
@@ -420,6 +420,9 @@
       }
     },
 
+    goBack() {
+      router.back()
+    },
     onBackPress() {
       this.saveHistory()
       router.back()

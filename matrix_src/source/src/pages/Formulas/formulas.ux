@@ -3,7 +3,7 @@
     <!-- 公式类型选择 -->
     <div class="view" if="{{!showList}}">
       <div class="header-bar">
-        <div class="back-btn" onclick="onBackPress">
+        <div class="back-btn" onclick="goBack">
           <text class="back-icon">‹</text>
         </div>
         <text class="page-title">公式大全</text>
@@ -22,7 +22,7 @@
     <!-- 类别内公式列表 -->
     <div class="view" if="{{showList}}">
       <div class="header-bar">
-        <div class="back-btn" onclick="onBackPress">
+        <div class="back-btn" onclick="goBack">
           <text class="back-icon">‹</text>
         </div>
         <text class="page-title">{{currentName}}</text>

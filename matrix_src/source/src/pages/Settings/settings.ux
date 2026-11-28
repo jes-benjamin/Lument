@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <div class="header-bar">
-      <div class="back-btn" onclick="onBackPress">
+      <div class="back-btn" onclick="goBack">
         <text class="back-icon">‹</text>
       </div>
       <text class="header-title">设置</text>
@@ -182,6 +182,9 @@
       smoothOn: true
     },
 
+    goBack() {
+      router.back()
+    },
     onBackPress() {
       router.back()
       return true

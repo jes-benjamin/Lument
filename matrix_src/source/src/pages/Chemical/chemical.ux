@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <div class="header-bar">
-      <div class="back-btn" onclick="onBackPress">
+      <div class="back-btn" onclick="goBack">
         <text class="back-arrow">‹</text>
       </div>
       <text class="header-title">化学方程式</text>
@@ -764,6 +764,9 @@
       }
     },
 
+    goBack() {
+      router.back()
+    },
     onBackPress() {
       router.back()
       return true

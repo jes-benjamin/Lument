@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <div class="header-bar">
-      <div class="back-btn" onclick="onBackPress">
+      <div class="back-btn" onclick="goBack">
         <text class="back-icon">‹</text>
       </div>
       <text class="title-text">货币换算</text>
@@ -319,6 +319,9 @@
       }
     },
 
+    goBack() {
+      router.back()
+    },
     onBackPress() {
       this.saveHistory()
       router.back()
