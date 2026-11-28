@@ -3,6 +3,16 @@
     <!-- 置顶栏背景 -->
     <div class="top-bar-bg"></div>
 
+    <!-- 返回按钮（与其他页面同位置同规格） -->
+    <div class="home-back" onclick="goBack">
+      <text class="home-back-arrow">‹</text>
+    </div>
+
+    <!-- 设置入口（置顶栏右边） -->
+    <div class="home-settings" onclick="openSettings">
+      <image class="home-settings-img" src="/Common/menu_settings.png"></image>
+    </div>
+
     <!-- 时钟 -->
     <text class="clock-text">{{currentTime}}</text>
 
@@ -54,6 +64,45 @@
     left: 0px;
     z-index: 1;
     background-color: #000000;
+  }
+
+  .home-back {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+  }
+
+  .home-back-arrow {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .home-settings {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+  }
+
+  .home-settings-img {
+    width: 44px;
+    height: 44px;
   }
 
   .clock-text {
@@ -280,6 +329,14 @@
 
     openItem(item) {
       router.push({ uri: item.route })
+    },
+
+    goBack() {
+      router.back()
+    },
+
+    openSettings() {
+      router.push({ uri: '/pages/Settings' })
     }
   }
 </script>
