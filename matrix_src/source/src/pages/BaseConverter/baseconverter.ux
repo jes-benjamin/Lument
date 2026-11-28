@@ -82,15 +82,15 @@
   }
 
   .header-back {
-    width: 72px;
-    height: 72px;
-    margin-left: 8px;
+    width: 80px;
+    height: 80px;
+    margin-left: 4px;
     border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 
@@ -110,7 +110,7 @@
   }
 
   .header-right {
-    width: 72px;
+    width: 80px;
     height: 72px;
     margin-right: 10px;
     background-color: transparent;
@@ -253,7 +253,7 @@
   }
 
   .keyboard {
-    width: 320px;
+    width: 328px;
     margin-top: 4px;
     flex-grow: 1;
     display: flex;
@@ -262,8 +262,8 @@
   }
 
   .key-row {
-    width: 320px;
-    height: 58px;
+    width: 328px;
+    height: 66px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
@@ -272,16 +272,14 @@
   }
 
   .key {
-    width: 74px;
-    height: 52px;
+    width: 82px;
+    height: 60px;
     border-radius: 32px;
-    margin-left: 3px;
-    margin-right: 3px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 

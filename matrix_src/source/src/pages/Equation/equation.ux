@@ -103,15 +103,15 @@
   }
 
   .header-back {
-    width: 72px;
-    height: 72px;
-    margin-left: 8px;
+    width: 80px;
+    height: 80px;
+    margin-left: 4px;
     border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 
@@ -130,7 +130,7 @@
   }
 
   .header-right {
-    width: 72px;
+    width: 80px;
     height: 72px;
     margin-right: 10px;
     background-color: transparent;
@@ -195,8 +195,8 @@
   }
 
   .key-row {
-    width: 320px;
-    height: 70px;
+    width: 328px;
+    height: 78px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -204,28 +204,26 @@
   }
 
   .key {
-    width: 74px;
-    height: 64px;
-    margin-left: 3px;
-    margin-right: 3px;
+    width: 82px;
+    height: 72px;
     border-radius: 32px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 
   .key-solve {
-    width: 314px;
-    height: 64px;
+    width: 322px;
+    height: 72px;
     border-radius: 32px;
     background-color: #0D6EFF;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 

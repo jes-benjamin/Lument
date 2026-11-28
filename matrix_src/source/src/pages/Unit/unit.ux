@@ -75,15 +75,15 @@
   }
 
   .header-back {
-    width: 72px;
-    height: 72px;
-    margin-left: 8px;
+    width: 80px;
+    height: 80px;
+    margin-left: 4px;
     border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 
@@ -103,7 +103,7 @@
   }
 
   .header-right {
-    width: 72px;
+    width: 80px;
     height: 72px;
     margin-right: 10px;
     background-color: transparent;
@@ -245,7 +245,7 @@
   }
 
   .keyboard {
-    width: 320px;
+    width: 328px;
     flex-grow: 1;
     margin-top: 2px;
     display: flex;
@@ -254,8 +254,8 @@
   }
 
   .key-row {
-    width: 320px;
-    height: 60px;
+    width: 328px;
+    height: 68px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
@@ -264,30 +264,26 @@
   }
 
   .key {
-    width: 74px;
-    height: 54px;
-    margin-left: 3px;
-    margin-right: 3px;
+    width: 82px;
+    height: 62px;
     border-radius: 32px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 
   .wide-key {
-    width: 152px;
-    height: 64px;
+    width: 160px;
+    height: 72px;
     border-radius: 32px;
-    margin-left: 4px;
-    margin-right: 4px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 

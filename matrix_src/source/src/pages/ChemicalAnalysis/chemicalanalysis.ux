@@ -39,15 +39,15 @@
   }
 
   .back-btn {
-    width: 72px;
-    height: 72px;
-    margin-left: 8px;
+    width: 80px;
+    height: 80px;
+    margin-left: 4px;
     border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-width: 5px;
+    border-width: 4px;
     border-color: #999999;
   }
 
@@ -58,7 +58,7 @@
   }
 
   .back-placeholder {
-    width: 72px;
+    width: 80px;
     height: 72px;
     margin-right: 8px;
     background-color: transparent;
