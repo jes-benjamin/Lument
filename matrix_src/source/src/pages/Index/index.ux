@@ -68,11 +68,11 @@
 
   .home-back {
     position: absolute;
-    top: 8px;
+    top: 4px;
     left: 8px;
-    width: 64px;
-    height: 64px;
-    border-radius: 32px;
+    width: 72px;
+    height: 72px;
+    border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
@@ -82,17 +82,17 @@
 
   .home-back-arrow {
     color: #ffffff;
-    font-size: 36px;
+    font-size: 42px;
     font-weight: 700;
   }
 
   .home-settings {
     position: absolute;
-    top: 8px;
+    top: 4px;
     right: 8px;
-    width: 64px;
-    height: 64px;
-    border-radius: 32px;
+    width: 72px;
+    height: 72px;
+    border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
@@ -101,8 +101,8 @@
   }
 
   .home-settings-img {
-    width: 44px;
-    height: 44px;
+    width: 48px;
+    height: 48px;
   }
 
   .clock-text {
@@ -240,7 +240,6 @@
     { id: 'numbercase', label: '数字大小写转换', img: '/Common/menu_numbercase.png', route: '/pages/NumberCase' },
     { id: 'random', label: '随机数生成', img: '/Common/menu_random.png', route: '/pages/Random' },
     { id: 'history', label: '历史记录', img: '/Common/menu_history.png', route: '/pages/History' },
-    { id: 'settings', label: '设置', img: '/Common/menu_settings.png', route: '/pages/Settings' }
   ]
 
   for (var mi = 0; mi < MENU.length; mi++) {

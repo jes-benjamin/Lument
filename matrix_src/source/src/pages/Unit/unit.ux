@@ -75,10 +75,10 @@
   }
 
   .header-back {
-    width: 64px;
-    height: 64px;
+    width: 72px;
+    height: 72px;
     margin-left: 8px;
-    border-radius: 32px;
+    border-radius: 36px;
     background-color: #262626;
     display: flex;
     align-items: center;
@@ -101,8 +101,8 @@
   }
 
   .header-right {
-    width: 64px;
-    height: 64px;
+    width: 72px;
+    height: 72px;
     margin-right: 10px;
     background-color: transparent;
   }

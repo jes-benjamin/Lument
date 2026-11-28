@@ -214,9 +214,9 @@
   }
 
   .back-btn {
-    width: 64px;
-    height: 64px;
-    border-radius: 32px;
+    width: 72px;
+    height: 72px;
+    border-radius: 36px;
     background-color: #262626;
     overflow: hidden;
     display: flex;
@@ -226,13 +226,13 @@
 
   .back-arrow {
     color: #ffffff;
-    font-size: 36px;
+    font-size: 42px;
     font-weight: 700;
   }
 
   .back-placeholder {
-    width: 64px;
-    height: 64px;
+    width: 72px;
+    height: 72px;
   }
 
   .header-title {
