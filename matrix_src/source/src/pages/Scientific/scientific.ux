@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <div class="page-header">
-      <div class="header-back" onclick="onBackPress"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
+      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
       <text class="header-title">科学计算器</text>
       <div class="header-right"></div>
     </div>
@@ -16,22 +16,22 @@
         <text class="kb-section-text">数字输入</text>
       </list-item>
       <list-item class="key-row">
-        <div class="key key-num" onclick="pressNumber('7')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k7.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('8')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k8.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('9')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k9.png"></image></div>
-        <div class="key key-soft" onclick="deleteLast"><image class="key-glyph" style="width:60px;height:60px" src="/Common/ui/del.png"></image></div>
+        <div class="key key-num" onclick="pressNumber('7')"><text class="num-text">7</text></div>
+        <div class="key key-num" onclick="pressNumber('8')"><text class="num-text">8</text></div>
+        <div class="key key-num" onclick="pressNumber('9')"><text class="num-text">9</text></div>
+        <div class="key key-soft" onclick="deleteLast"><text class="func-text">DEL</text></div>
       </list-item>
       <list-item class="key-row">
-        <div class="key key-num" onclick="pressNumber('4')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k4.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('5')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k5.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('6')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k6.png"></image></div>
-        <div class="key key-soft" onclick="clearAll"><image class="key-glyph" style="width:60px;height:60px" src="/Common/ui/ac.png"></image></div>
+        <div class="key key-num" onclick="pressNumber('4')"><text class="num-text">4</text></div>
+        <div class="key key-num" onclick="pressNumber('5')"><text class="num-text">5</text></div>
+        <div class="key key-num" onclick="pressNumber('6')"><text class="num-text">6</text></div>
+        <div class="key key-soft" onclick="clearAll"><text class="func-text">AC</text></div>
       </list-item>
       <list-item class="key-row">
-        <div class="key key-num" onclick="pressNumber('1')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k1.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('2')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k2.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('3')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k3.png"></image></div>
-        <div class="key key-num" onclick="pressNumber('0')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k0.png"></image></div>
+        <div class="key key-num" onclick="pressNumber('1')"><text class="num-text">1</text></div>
+        <div class="key key-num" onclick="pressNumber('2')"><text class="num-text">2</text></div>
+        <div class="key key-num" onclick="pressNumber('3')"><text class="num-text">3</text></div>
+        <div class="key key-num" onclick="pressNumber('0')"><text class="num-text">0</text></div>
       </list-item>
 
       <list-item class="kb-section">
@@ -50,7 +50,7 @@
         <div class="key key-soft" onclick="pressParen(')')"><text class="num-text">)</text></div>
       </list-item>
       <list-item class="key-row">
-        <div class="key key-soft" onclick="pressNumber('00')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k00.png"></image></div>
+        <div class="key key-soft" onclick="pressNumber('00')"><text class="num-text">00</text></div>
         <div class="key key-equal" onclick="calculate"><text class="num-dark">=</text></div>
       </list-item>
 
@@ -110,8 +110,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-  
-    overflow: hidden;
   }
 
   .back-icon {
@@ -201,8 +199,6 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
-  
-    overflow: hidden;
   }
 
   .key {
@@ -215,36 +211,26 @@
     display: flex;
     align-items: center;
     justify-content: center;
-  
-    overflow: hidden;
   }
 
   .key-num {
     border-radius: 32px;
     background-color: #262626;
-  
-    overflow: hidden;
   }
 
   .key-soft {
     border-radius: 32px;
     background-color: #262626;
-  
-    overflow: hidden;
   }
 
   .key-op {
     border-radius: 32px;
     background-color: #262626;
-  
-    overflow: hidden;
   }
 
   .key-equal {
     border-radius: 32px;
     background-color: #262626;
-  
-    overflow: hidden;
   }
 
   .num-text {

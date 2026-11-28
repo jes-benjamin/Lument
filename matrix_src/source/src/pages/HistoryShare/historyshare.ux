@@ -1,7 +1,9 @@
 <template>
   <div class="page">
     <div class="header-bar">
-      <div class="back-btn" onclick="goBack"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
+      <div class="back-btn" onclick="goBack">
+        <text class="back-icon">‹</text>
+      </div>
       <div class="header-center"></div>
       <div class="header-slot"></div>
     </div>
@@ -39,8 +41,6 @@
     align-items: center;
     justify-content: center;
     margin-left: 8px;
-  
-    overflow: hidden;
   }
 
   .back-icon {

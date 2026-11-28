@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <div class="page-header">
-      <div class="header-back" onclick="onBackPress"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
+      <div class="header-back" onclick="onBackPress"><text class="back-icon">‹</text></div>
       <text class="header-title">单位换算</text>
       <div class="header-right"></div>
     </div>
@@ -30,26 +30,26 @@
 
     <div class="keyboard">
       <div class="key-row">
-        <div class="key key-num" onclick="pressKey('7')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k7.png"></image></div>
-        <div class="key key-num" onclick="pressKey('8')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k8.png"></image></div>
-        <div class="key key-num" onclick="pressKey('9')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k9.png"></image></div>
-        <div class="key key-func" onclick="deleteInput"><image class="key-glyph" style="width:60px;height:60px" src="/Common/ui/del.png"></image></div>
+        <div class="key key-num" onclick="pressKey('7')"><text class="key-label">7</text></div>
+        <div class="key key-num" onclick="pressKey('8')"><text class="key-label">8</text></div>
+        <div class="key key-num" onclick="pressKey('9')"><text class="key-label">9</text></div>
+        <div class="key key-func" onclick="deleteInput"><text class="key-label-sm">DEL</text></div>
       </div>
       <div class="key-row">
-        <div class="key key-num" onclick="pressKey('4')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k4.png"></image></div>
-        <div class="key key-num" onclick="pressKey('5')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k5.png"></image></div>
-        <div class="key key-num" onclick="pressKey('6')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k6.png"></image></div>
+        <div class="key key-num" onclick="pressKey('4')"><text class="key-label">4</text></div>
+        <div class="key key-num" onclick="pressKey('5')"><text class="key-label">5</text></div>
+        <div class="key key-num" onclick="pressKey('6')"><text class="key-label">6</text></div>
         <div class="key key-ac" onclick="clearInput"><text class="key-label">C</text></div>
       </div>
       <div class="key-row">
-        <div class="key key-num" onclick="pressKey('1')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k1.png"></image></div>
-        <div class="key key-num" onclick="pressKey('2')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k2.png"></image></div>
-        <div class="key key-num" onclick="pressKey('3')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k3.png"></image></div>
-        <div class="key key-num" onclick="pressKey('0')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k0.png"></image></div>
+        <div class="key key-num" onclick="pressKey('1')"><text class="key-label">1</text></div>
+        <div class="key key-num" onclick="pressKey('2')"><text class="key-label">2</text></div>
+        <div class="key key-num" onclick="pressKey('3')"><text class="key-label">3</text></div>
+        <div class="key key-num" onclick="pressKey('0')"><text class="key-label">0</text></div>
       </div>
       <div class="key-row">
         <div class="wide-key key-func" onclick="pressKey('.')"><text class="key-label">.</text></div>
-        <div class="wide-key key-func" onclick="pressKey('00')"><image class="key-glyph" style="width:100%;height:100%" src="/Common/ui/k00.png"></image></div>
+        <div class="wide-key key-func" onclick="pressKey('00')"><text class="key-label">00</text></div>
       </div>
     </div>
   </div>
@@ -83,8 +83,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-  
-    overflow: hidden;
   }
 
   .back-icon {
@@ -251,8 +249,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-  
-    overflow: hidden;
   }
 
   .key-row {
@@ -263,8 +259,6 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
-  
-    overflow: hidden;
   }
 
   .key {
@@ -277,8 +271,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-  
-    overflow: hidden;
   }
 
   .wide-key {
@@ -297,39 +289,29 @@
     border-radius: 32px;
     background-color: #262626;
     height: 54px;
-  
-    overflow: hidden;
   }
 
   .key-func {
     border-radius: 32px;
     background-color: #262626;
     height: 54px;
-  
-    overflow: hidden;
   }
 
   .key-ac {
     border-radius: 32px;
     background-color: #262626;
-  
-    overflow: hidden;
   }
 
   .key-label {
     color: #FFFFFF;
     font-size: 30px;
     font-weight: 700;
-  
-    overflow: hidden;
   }
 
   .key-label-sm {
     color: #FFFFFF;
     font-size: 20px;
     font-weight: 700;
-  
-    overflow: hidden;
   }
 </style>
 

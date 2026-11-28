@@ -1,7 +1,9 @@
 <template>
   <div class="page">
     <div class="header-bar">
-      <div class="back-btn" onclick="onBackPress"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
+      <div class="back-btn" onclick="onBackPress">
+        <text class="back-icon">‹</text>
+      </div>
       <text class="header-title">历史记录</text>
       <div class="header-slot"></div>
     </div>
@@ -68,8 +70,6 @@
     align-items: center;
     justify-content: center;
     margin-left: 8px;
-  
-    overflow: hidden;
   }
 
   .back-icon {

@@ -3,7 +3,9 @@
     <!-- 公式类型选择 -->
     <div class="view" if="{{!showList}}">
       <div class="header-bar">
-        <div class="back-btn" onclick="onBackPress"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
+        <div class="back-btn" onclick="onBackPress">
+          <text class="back-icon">‹</text>
+        </div>
         <text class="page-title">公式大全</text>
         <div class="header-slot"></div>
       </div>
@@ -20,7 +22,9 @@
     <!-- 类别内公式列表 -->
     <div class="view" if="{{showList}}">
       <div class="header-bar">
-        <div class="back-btn" onclick="onBackPress"><image style="width:80px;height:80px" src="/Common/ui/back.png"></image></div>
+        <div class="back-btn" onclick="onBackPress">
+          <text class="back-icon">‹</text>
+        </div>
         <text class="page-title">{{currentName}}</text>
         <div class="header-slot"></div>
       </div>
@@ -72,8 +76,6 @@
     align-items: center;
     justify-content: center;
     margin-left: 8px;
-  
-    overflow: hidden;
   }
 
   .back-icon {
