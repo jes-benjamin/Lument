@@ -78,7 +78,6 @@
     align-items: center;
     justify-content: center;
     margin-left: 8px;
-    box-sizing: border-box;
     border-width: 2px;
     border-color: #999999;
   }
@@ -226,7 +225,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-sizing: border-box;
     border-width: 2px;
     border-color: #999999;
   }
@@ -240,7 +238,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-sizing: border-box;
     border-width: 2px;
     border-color: #999999;
   }
