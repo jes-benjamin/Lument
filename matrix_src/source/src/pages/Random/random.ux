@@ -79,6 +79,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .back-icon {
@@ -180,6 +182,8 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key-row {
@@ -190,6 +194,8 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key {
@@ -202,23 +208,31 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key-num {
     border-radius: 32px;
     background-color: #262626;
     height: 58px;
+  
+    overflow: hidden;
   }
 
   .key-func {
     border-radius: 32px;
     background-color: #262626;
     height: 58px;
+  
+    overflow: hidden;
   }
 
   .key-toggle {
     border-radius: 32px;
     background-color: #262626;
+  
+    overflow: hidden;
   }
 
   .toggle-on {
@@ -228,18 +242,24 @@
   .key-gen {
     border-radius: 32px;
     background-color: #0D6EFF;
+  
+    overflow: hidden;
   }
 
   .key-text {
     color: #FFFFFF;
     font-size: 30px;
     font-weight: 700;
+  
+    overflow: hidden;
   }
 
   .key-small {
     color: #FFFFFF;
     font-size: 20px;
     font-weight: 700;
+  
+    overflow: hidden;
   }
 </style>
 

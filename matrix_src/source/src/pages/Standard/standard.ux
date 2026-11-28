@@ -85,6 +85,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .back-icon {
@@ -174,6 +176,8 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key {
@@ -186,26 +190,36 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key-num {
     border-radius: 32px;
     background-color: #262626;
+  
+    overflow: hidden;
   }
 
   .key-soft {
     border-radius: 32px;
     background-color: #262626;
+  
+    overflow: hidden;
   }
 
   .key-op {
     border-radius: 32px;
     background-color: #262626;
+  
+    overflow: hidden;
   }
 
   .key-equal {
     border-radius: 32px;
     background-color: #262626;
+  
+    overflow: hidden;
   }
 
   .num-text {

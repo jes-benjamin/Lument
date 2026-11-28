@@ -90,6 +90,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .back-icon {
@@ -257,6 +259,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+  
+    overflow: hidden;
   }
 
   .key-row {
@@ -267,6 +271,8 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key {
@@ -279,28 +285,38 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  
+    overflow: hidden;
   }
 
   .key-num {
     background-color: #262626;
     height: 52px;
+  
+    overflow: hidden;
   }
 
   .key-func {
     background-color: #262626;
     height: 52px;
+  
+    overflow: hidden;
   }
 
   .key-text {
     color: #FFFFFF;
     font-size: 30px;
     font-weight: 700;
+  
+    overflow: hidden;
   }
 
   .key-small {
     color: #FFFFFF;
     font-size: 18px;
     font-weight: 700;
+  
+    overflow: hidden;
   }
 </style>
 
