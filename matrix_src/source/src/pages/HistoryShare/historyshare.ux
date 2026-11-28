@@ -1,7 +1,11 @@
 <template>
   <div class="page">
-    <div class="back-btn" onclick="goBack">
-      <text class="back-text">‹ 返回</text>
+    <div class="header-bar">
+      <div class="back-btn" onclick="goBack">
+        <text class="back-icon">‹</text>
+      </div>
+      <div class="header-center"></div>
+      <div class="header-slot"></div>
     </div>
     <div class="qr-box">
       <qrcode class="qr-code" value="{{qrText}}"></qrcode>
@@ -20,23 +24,39 @@
     align-items: center;
   }
 
+  .header-bar {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
   .back-btn {
-    width: 110px;
-    height: 40px;
-    border-radius: 20px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 24px;
+    margin-left: 8px;
   }
 
-  .back-text {
+  .back-icon {
     color: #ffffff;
-    font-size: 22px;
-    font-weight: 700;
+    font-size: 34px;
+    font-weight: 800;
+  }
+
+  .header-center {
+    flex-grow: 1;
+  }
+
+  .header-slot {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
   }
 
   .qr-box {
@@ -44,7 +64,7 @@
     height: 280px;
     flex-grow: 1;
     background-color: #ffffff;
-    border-radius: 16px;
+    border-radius: 28px;
     margin-top: 24px;
     display: flex;
     align-items: center;
@@ -59,7 +79,7 @@
   }
 
   .qr-caption {
-    color: #888888;
+    color: #A8A8A8;
     font-size: 20px;
     margin-top: 16px;
   }

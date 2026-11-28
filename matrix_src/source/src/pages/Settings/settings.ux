@@ -1,7 +1,11 @@
 <template>
   <div class="page">
     <div class="header-bar">
+      <div class="back-btn" onclick="onBackPress">
+        <text class="back-icon">‹</text>
+      </div>
       <text class="header-title">设置</text>
+      <div class="header-slot"></div>
     </div>
 
     <list class="settings-list">
@@ -60,19 +64,42 @@
   }
 
   .header-bar {
-    width: 320px;
-    height: 48px;
-    margin-top: 12px;
+    width: 100%;
+    height: 80px;
     display: flex;
     flex-direction: row;
     align-items: center;
+  }
+
+  .back-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
     justify-content: center;
+    margin-left: 8px;
+  }
+
+  .back-icon {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
   }
 
   .header-title {
+    flex-grow: 1;
     color: #ffffff;
-    font-size: 28px;
+    font-size: 30px;
     font-weight: 800;
+    text-align: center;
+  }
+
+  .header-slot {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
   }
 
   .settings-list {
@@ -86,10 +113,8 @@
   .setting-item {
     width: 320px;
     height: 84px;
-    border-radius: 42px;
-    background-color: rgba(128, 128, 128, 0.35);
-    border-width: 3px;
-    border-color: #888888;
+    border-radius: 28px;
+    background-color: #262626;
     margin-top: 10px;
     display: flex;
     flex-direction: row;
@@ -116,7 +141,7 @@
 
   .setting-label {
     color: #ffffff;
-    font-size: 22px;
+    font-size: 26px;
     font-weight: 800;
   }
 
@@ -126,7 +151,7 @@
   }
 
   .desc-text {
-    color: #888888;
+    color: #999999;
     font-size: 17px;
     line-height: 22px;
   }

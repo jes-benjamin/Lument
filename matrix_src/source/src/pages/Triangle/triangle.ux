@@ -5,6 +5,7 @@
       <div class="header-bar">
         <div class="back-btn" onclick="goBack"><text class="back-text">‹</text></div>
         <text class="header-title">三角几何</text>
+        <div class="header-right"></div>
       </div>
 
       <div class="side-row">
@@ -53,6 +54,7 @@
       <div class="result-header">
         <div class="back-btn" onclick="backToInput"><text class="back-text">‹</text></div>
         <text class="header-title">三角形</text>
+        <div class="header-right"></div>
       </div>
 
       <div class="tri-wrap">
@@ -99,24 +101,20 @@
   }
 
   .header-bar {
-    width: 320px;
-    height: 56px;
-    margin-top: 8px;
-    position: relative;
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
   }
 
   .back-btn {
-    position: absolute;
-    left: 0px;
-    top: 2px;
-    width: 52px;
-    height: 52px;
-    border-radius: 26px;
-    background-color: #2a2a2a;
+    width: 64px;
+    height: 64px;
+    margin-left: 8px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -124,15 +122,23 @@
 
   .back-text {
     color: #ffffff;
-    font-size: 32px;
-    font-weight: 800;
+    font-size: 34px;
+    font-weight: 700;
   }
 
   .header-title {
+    flex-grow: 1;
     color: #ffffff;
     font-size: 30px;
-    font-weight: 800;
+    font-weight: 700;
     text-align: center;
+  }
+
+  .header-right {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
+    background-color: transparent;
   }
 
   .side-row {
@@ -146,10 +152,8 @@
   .side-box {
     width: 100px;
     height: 60px;
-    border-radius: 20px;
-    background-color: rgba(128, 128, 128, 0.3);
-    border-width: 2px;
-    border-color: #888888;
+    border-radius: 24px;
+    background-color: #262626;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -157,21 +161,20 @@
   }
 
   .side-active {
-    border-color: #6495ed;
-    background-color: rgba(100, 149, 237, 0.35);
+    background-color: #0d6eff;
   }
 
   .side-label {
-    color: #cccccc;
+    color: #a8a8a8;
     font-size: 24px;
-    font-weight: 800;
+    font-weight: 700;
     margin-right: 8px;
   }
 
   .side-val {
     color: #ffffff;
     font-size: 26px;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .keyboard {
@@ -185,7 +188,7 @@
 
   .key-row {
     width: 320px;
-    height: 58px;
+    height: 70px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
@@ -195,9 +198,11 @@
 
   .key {
     width: 74px;
-    height: 52px;
+    height: 64px;
     margin-left: 3px;
     margin-right: 3px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -205,59 +210,51 @@
 
   .key-solve {
     width: 156px;
-    height: 52px;
-    border-radius: 26px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #0d6eff;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .key-num {
-    border-radius: 26px;
-    background-color: rgba(128, 128, 128, 0.35);
-    border-width: 2px;
-    border-color: #888888;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-soft {
-    border-radius: 24px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    border-radius: 32px;
+    background-color: #262626;
   }
 
   .key-equal {
-    border-radius: 24px;
-    background-color: rgba(147, 112, 219, 0.4);
-    border-width: 2px;
-    border-color: #9370db;
+    border-radius: 32px;
+    background-color: #0d6eff;
   }
 
   .num-text {
     color: #ffffff;
-    font-size: 28px;
-    font-weight: 800;
+    font-size: 30px;
+    font-weight: 700;
   }
 
   .func-text {
     color: #ffffff;
-    font-size: 16px;
-    font-weight: 800;
+    font-size: 18px;
+    font-weight: 700;
   }
 
   .num-dark {
-    color: #1a1a2e;
-    font-size: 16px;
-    font-weight: 800;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
   }
 
   .solve-text {
     color: #ffffff;
-    font-size: 16px;
-    font-weight: 800;
+    font-size: 18px;
+    font-weight: 700;
   }
 
   .result-mode {
@@ -269,14 +266,12 @@
   }
 
   .result-header {
-    width: 320px;
-    height: 52px;
-    margin-top: 6px;
-    position: relative;
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
   }
 
   .result-list {
@@ -310,14 +305,14 @@
     margin-left: -2.5px;
     margin-top: -2.5px;
     border-radius: 2.5px;
-    background-color: #6495ed;
+    background-color: #0d6eff;
   }
 
   .vertex-tag {
     position: absolute;
-    color: #ff6b6b;
+    color: #ffffff;
     font-size: 18px;
-    font-weight: 800;
+    font-weight: 700;
     margin-left: -6px;
     margin-top: -8px;
   }
@@ -325,8 +320,8 @@
   .angle-item {
     width: 320px;
     height: 92px;
-    border-radius: 18px;
-    background-color: rgba(128, 128, 128, 0.25);
+    border-radius: 28px;
+    background-color: #262626;
     margin-top: 10px;
     display: flex;
     flex-direction: column;
@@ -342,16 +337,16 @@
   }
 
   .angle-name {
-    color: #6495ed;
-    font-size: 24px;
-    font-weight: 800;
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 700;
     margin-right: 12px;
   }
 
   .angle-deg {
     color: #ffffff;
-    font-size: 24px;
-    font-weight: 800;
+    font-size: 26px;
+    font-weight: 700;
   }
 
   .trig-row {
@@ -363,8 +358,8 @@
   }
 
   .angle-trig {
-    color: #cccccc;
-    font-size: 17px;
+    color: #999999;
+    font-size: 20px;
     font-weight: 700;
     margin-left: 8px;
     margin-right: 8px;

@@ -1,7 +1,11 @@
 <template>
   <div class="page">
     <div class="header-bar">
+      <div class="back-btn" onclick="onBackPress">
+        <text class="back-icon">‹</text>
+      </div>
       <text class="header-title">历史记录</text>
+      <div class="header-slot"></div>
     </div>
 
     <div class="clear-btn" onclick="showConfirmDialog">
@@ -24,12 +28,16 @@
 
     <!-- 删除确认弹窗 -->
     <div class="confirm-overlay" if="{{showConfirm}}">
-      <div class="confirm-top-btn" onclick="cancelDelete">
-        <text class="cancel-icon">✕</text>
-      </div>
-      <text class="confirm-text">是否确定删除？</text>
-      <div class="confirm-bottom-btn" onclick="confirmDelete">
-        <text class="ok-icon">✓</text>
+      <div class="confirm-box">
+        <text class="confirm-text">是否确定删除？</text>
+        <div class="confirm-actions">
+          <div class="confirm-cancel-btn" onclick="cancelDelete">
+            <text class="cancel-icon">✕</text>
+          </div>
+          <div class="confirm-ok-btn" onclick="confirmDelete">
+            <text class="ok-icon">✓</text>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -46,28 +54,49 @@
   }
 
   .header-bar {
-    width: 320px;
-    height: 40px;
-    margin-top: 10px;
+    width: 100%;
+    height: 80px;
     display: flex;
     flex-direction: row;
     align-items: center;
+  }
+
+  .back-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
     justify-content: center;
+    margin-left: 8px;
+  }
+
+  .back-icon {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
   }
 
   .header-title {
+    flex-grow: 1;
     color: #ffffff;
     font-size: 30px;
     font-weight: 800;
+    text-align: center;
+  }
+
+  .header-slot {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
   }
 
   .clear-btn {
     width: 240px;
     height: 64px;
     border-radius: 32px;
-    background-color: rgba(211, 47, 47, 0.35);
-    border-width: 3px;
-    border-color: #d32f2f;
+    background-color: #262626;
     margin-top: 6px;
     display: flex;
     align-items: center;
@@ -91,9 +120,9 @@
 
   .history-card {
     width: 320px;
-    border-radius: 16px;
-    background-color: #1a1a1a;
-    margin-top: 6px;
+    border-radius: 28px;
+    background-color: #262626;
+    margin-top: 10px;
     padding-left: 12px;
     padding-right: 12px;
     padding-top: 8px;
@@ -104,21 +133,21 @@
   }
 
   .history-type {
-    color: #9370db;
+    color: #999999;
     font-size: 18px;
     font-weight: 800;
   }
 
   .history-expr {
-    color: #888888;
-    font-size: 24px;
+    color: #ffffff;
+    font-size: 26px;
     line-height: 30px;
     margin-top: 4px;
   }
 
   .history-result {
-    color: #ffffff;
-    font-size: 28px;
+    color: #A8A8A8;
+    font-size: 20px;
     font-weight: 800;
     line-height: 36px;
     margin-top: 4px;
@@ -142,7 +171,7 @@
   }
 
   .empty-text {
-    color: #555555;
+    color: #999999;
     font-size: 24px;
     text-align: center;
     margin-top: 40px;
@@ -155,39 +184,61 @@
     left: 0px;
     width: 100%;
     height: 100%;
-    background-color: #000000;
+    background-color: rgba(0, 0, 0, 0.6);
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
   }
 
-  .confirm-top-btn {
-    width: 336px;
-    height: 100px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 3px;
-    border-color: #6495ed;
+  .confirm-box {
+    width: 280px;
+    border-radius: 28px;
+    background-color: #262626;
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 28px;
+    padding-bottom: 24px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .confirm-actions {
+    display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
+    margin-top: 20px;
   }
 
   .confirm-text {
     color: #ffffff;
     font-size: 32px;
     font-weight: 800;
+    text-align: center;
   }
 
-  .confirm-bottom-btn {
-    width: 336px;
-    height: 100px;
-    background-color: rgba(211, 47, 47, 0.35);
-    border-width: 3px;
-    border-color: #d32f2f;
+  .confirm-cancel-btn {
+    width: 100px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #000000;
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-right: 12px;
+  }
+
+  .confirm-ok-btn {
+    width: 100px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #0D6EFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 12px;
   }
 
   .cancel-icon {

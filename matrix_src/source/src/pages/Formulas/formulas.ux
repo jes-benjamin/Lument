@@ -2,10 +2,13 @@
   <div class="page">
     <!-- 公式类型选择 -->
     <div class="view" if="{{!showList}}">
-      <div class="back-btn" onclick="goBack">
-        <text class="back-text">‹ 返回</text>
+      <div class="header-bar">
+        <div class="back-btn" onclick="onBackPress">
+          <text class="back-icon">‹</text>
+        </div>
+        <text class="page-title">公式大全</text>
+        <div class="header-slot"></div>
       </div>
-      <text class="page-title">公式大全</text>
       <list class="cat-list">
         <list-item class="cat-item" type="cat" for="{{catNames}}" onclick="selectCat($item)">
           <text class="cat-text">{{$item}}</text>
@@ -18,10 +21,13 @@
 
     <!-- 类别内公式列表 -->
     <div class="view" if="{{showList}}">
-      <div class="back-btn" onclick="backToCats">
-        <text class="back-text">‹ 类型</text>
+      <div class="header-bar">
+        <div class="back-btn" onclick="onBackPress">
+          <text class="back-icon">‹</text>
+        </div>
+        <text class="page-title">{{currentName}}</text>
+        <div class="header-slot"></div>
       </div>
-      <text class="page-title">{{currentName}}</text>
       <list class="formula-list">
         <list-item class="formula-card" type="formula" for="{{formulaList}}" style="height:{{$item.h}}px">
           <text class="formula-title">{{$item.title}}</text>
@@ -53,32 +59,44 @@
     align-items: center;
   }
 
+  .header-bar {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
   .back-btn {
-    width: 110px;
-    height: 40px;
-    border-radius: 20px;
-    background-color: rgba(100, 149, 237, 0.35);
-    border-width: 2px;
-    border-color: #6495ed;
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 10px;
+    margin-left: 8px;
   }
 
-  .back-text {
+  .back-icon {
     color: #ffffff;
-    font-size: 22px;
-    font-weight: 700;
+    font-size: 34px;
+    font-weight: 800;
+  }
+
+  .header-slot {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
   }
 
   .page-title {
+    flex-grow: 1;
     color: #ffffff;
-    font-size: 24px;
+    font-size: 30px;
     font-weight: 800;
-    margin-top: 5px;
-    height: 32px;
     text-align: center;
+    line-height: 34px;
   }
 
   .cat-list {
@@ -93,10 +111,8 @@
   .cat-item {
     width: 320px;
     height: 54px;
-    border-radius: 27px;
-    background-color: rgba(147, 112, 219, 0.35);
-    border-width: 3px;
-    border-color: #9370db;
+    border-radius: 28px;
+    background-color: #262626;
     margin-top: 6px;
     display: flex;
     align-items: center;
@@ -120,9 +136,9 @@
 
   .formula-card {
     width: 320px;
-    background-color: #1a1a1a;
-    border-radius: 14px;
-    margin-top: 6px;
+    background-color: #262626;
+    border-radius: 28px;
+    margin-top: 10px;
     padding-left: 12px;
     padding-right: 12px;
     padding-top: 8px;
@@ -132,7 +148,7 @@
   }
 
   .formula-title {
-    color: #9370db;
+    color: #A8A8A8;
     font-size: 18px;
     font-weight: 800;
     height: 24px;

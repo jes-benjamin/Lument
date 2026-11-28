@@ -137,7 +137,7 @@
 
   .key-row {
     width: 320px;
-    height: 70px;
+    height: 64px;
     flex-grow: 1;
     display: flex;
     flex-direction: row;
@@ -147,7 +147,7 @@
 
   .key {
     width: 74px;
-    height: 64px;
+    height: 58px;
     margin-left: 3px;
     margin-right: 3px;
     border-radius: 32px;
@@ -172,21 +172,25 @@
   .key-num {
     border-radius: 32px;
     background-color: #262626;
+    height: 58px;
   }
 
   .key-soft {
     border-radius: 32px;
     background-color: #262626;
+    height: 58px;
   }
 
   .key-op {
     border-radius: 32px;
     background-color: #262626;
+    height: 58px;
   }
 
   .key-equal {
     border-radius: 32px;
     background-color: #262626;
+    height: 58px;
   }
 
   .num-text {

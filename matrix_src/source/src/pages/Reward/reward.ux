@@ -1,7 +1,11 @@
 <template>
   <div class="page">
     <div class="header-bar">
+      <div class="back-btn" onclick="onBackPress">
+        <text class="back-icon">‹</text>
+      </div>
       <text class="header-title">赞赏我们</text>
+      <div class="header-slot"></div>
     </div>
 
     <div class="qrcode-box">
@@ -23,26 +27,49 @@
   }
 
   .header-bar {
-    width: 320px;
-    height: 48px;
-    margin-top: 24px;
+    width: 100%;
+    height: 80px;
     display: flex;
     flex-direction: row;
     align-items: center;
+  }
+
+  .back-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 32px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
     justify-content: center;
+    margin-left: 8px;
+  }
+
+  .back-icon {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
   }
 
   .header-title {
+    flex-grow: 1;
     color: #ffffff;
-    font-size: 28px;
+    font-size: 30px;
     font-weight: 800;
+    text-align: center;
+  }
+
+  .header-slot {
+    width: 64px;
+    height: 64px;
+    margin-right: 8px;
   }
 
   .qrcode-box {
     width: 260px;
     height: 260px;
     flex-grow: 1;
-    border-radius: 20px;
+    border-radius: 28px;
     background-color: #ffffff;
     margin-top: 28px;
     display: flex;
@@ -58,7 +85,7 @@
   }
 
   .hint-text {
-    color: #888888;
+    color: #A8A8A8;
     font-size: 24px;
     font-weight: 700;
     margin-top: 16px;
