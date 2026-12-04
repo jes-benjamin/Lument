@@ -155,14 +155,14 @@
     height: 22px;
     color: #999999;
     font-size: 20px;
-    text-align: center;
+    text-align: right;
   }
 
   .result-text {
     width: 272px;
     height: 42px;
     color: #FFFFFF;
-    font-size: 34px;
+    font-size: 26px;
     font-weight: 700;
     text-align: center;
   }
