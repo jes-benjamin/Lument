@@ -140,8 +140,9 @@
 
   .result-text {
     color: #ffffff;
-    font-size: 26px;
+    font-size: 20px;
     font-weight: 700;
+    text-align: right;
   }
 
   .kb-list {

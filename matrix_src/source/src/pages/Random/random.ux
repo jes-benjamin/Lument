@@ -140,9 +140,10 @@
 
   .field-value {
     color: #FFFFFF;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 700;
     margin-top: 1px;
+    text-align: right;
   }
 
   .result-card {
@@ -159,9 +160,10 @@
 
   .result-main {
     color: #FFFFFF;
-    font-size: 26px;
+    font-size: 20px;
     font-weight: 700;
-    line-height: 32px;
+    line-height: 26px;
+    text-align: right;
   }
 
   .result-desc {

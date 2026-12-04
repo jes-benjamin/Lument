@@ -111,7 +111,7 @@
     width: 272px;
     height: 22px;
     color: #999999;
-    font-size: 20px;
+    font-size: 16px;
     text-align: right;
   }
 
@@ -119,9 +119,9 @@
     width: 272px;
     height: 48px;
     color: #FFFFFF;
-    font-size: 26px;
+    font-size: 20px;
     font-weight: 700;
-    text-align: center;
+    text-align: right;
   }
 
   .keyboard {

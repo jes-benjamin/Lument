@@ -115,7 +115,7 @@
     width: 272px;
     height: 44px;
     color: #999999;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 700;
     text-align: right;
   }

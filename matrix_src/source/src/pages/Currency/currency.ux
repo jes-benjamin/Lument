@@ -185,8 +185,9 @@
 
   .result-value {
     color: #ffffff;
-    font-size: 28px;
+    font-size: 22px;
     font-weight: 800;
+    text-align: right;
   }
 
   .unit-label {

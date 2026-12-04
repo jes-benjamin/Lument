@@ -211,8 +211,9 @@
   .result-value {
     width: 216px;
     color: #FFFFFF;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 700;
+    text-align: right;
   }
 
   .to-base-nav {
